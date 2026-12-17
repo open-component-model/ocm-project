@@ -39,7 +39,7 @@ jobs:
           private-key: ${{ secrets.PROJECT_BOT_PRIVATE_KEY }}
           # Project items come from many repos in the org, so the token must
           # cover every repo of the installation, not only this one.
-          owner: ${{ github.repository_owner }}
+          owner: ${{ github.repository_owner }} # zizmor: ignore[github-app]
           permission-organization-projects: write
           permission-issues: write
 
